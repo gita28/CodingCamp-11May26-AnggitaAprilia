@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    background: hsl(216, 78%, 47%);
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgb(208, 16, 16);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.list {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.delete {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.balance {
+    text-align: center;
+    font-size: 20px;
+}
